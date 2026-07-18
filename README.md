@@ -1,7 +1,7 @@
 <!--
   GitHub Profile README
   Repo name must exactly match your username: kit25csebthilagamp-ship-it/kit25csebthilagamp-ship-it
-  Replace every [PLACEHOLDER] below with your real info before pushing.
+  Replace every [THILAGAM PADMANATHAN] below with your real info before pushing.
 -->
 
 <div align="center">
